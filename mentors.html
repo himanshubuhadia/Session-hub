@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SessionHub - Find Mentors</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-gradient-primary fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">SessionHub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link active" href="mentors.html">Mentors</a></li>
+          <li class="nav-item"><a class="nav-link" href="book.html">Book Session</a></li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="admin.html">Admin</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Find Your Mentor</h1>
+      <p class="mb-4">Connect with experts in Java, DSA & Career development</p>
+      
+      <!-- Filter -->
+      <div class="row justify-content-center">
+        <div class="col-md-4 col-8">
+          <select id="mentorFilter" class="form-select form-select-lg filter-select">
+            <option value="all">All Mentors</option>
+            <option value="java">Java</option>
+            <option value="dsa">DSA</option>
+            <option value="career">Career</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mentors Grid -->
+  <section class="py-5 pb-5">
+    <div class="container">
+      <div id="mentorsGrid" class="row g-4">
+        <!-- Mentor cards populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      initMentorsPage();
+    });
+  </script>
+</body>
+</html>
